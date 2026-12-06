@@ -1,36 +1,173 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
-  <title id="title">Ryan Falcão — Backend Developer</title>
-  <desc id="desc">A calm green landscape with misty mountains and a lake, matching Ryan's portfolio visual identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Ryan Falcão — Backend Engineer | Java, Spring Boot, Python &amp; PostgreSQL</title>
+  <desc id="desc">Kinetic cyberpunk editorial GitHub banner inspired by Akira, Evangelion, and Cowboy Bebop, highlighting Ryan Falcão's backend engineering profile and internship availability.</desc>
+
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#dce7df"/>
-      <stop offset=".48" stop-color="#aebfb4"/>
-      <stop offset="1" stop-color="#557766"/>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes syncGlow {
+        0%, 100% { stroke-opacity: 0.95; }
+        50% { stroke-opacity: 0.45; }
+      }
+      .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+      .sync-line { animation: syncGlow 3s ease-in-out infinite; }
+    </style>
+
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070709"/>
+      <stop offset="60%" stop-color="#0B0B10"/>
+      <stop offset="100%" stop-color="#110B0E"/>
     </linearGradient>
-    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#91aaa0"/>
-      <stop offset="1" stop-color="#294e40"/>
+
+    <radialGradient id="crimson-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 90) rotate(135) scale(460 280)">
+      <stop offset="0%" stop-color="#E61E2A" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#E61E2A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E61E2A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="amber-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 320) rotate(-15) scale(380 180)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="akira-trail-red" x1="650" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E61E2A" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#E61E2A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E61E2A" stop-opacity="0.15"/>
     </linearGradient>
-    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#10271f" stop-opacity=".82"/>
-      <stop offset=".56" stop-color="#10271f" stop-opacity=".34"/>
-      <stop offset="1" stop-color="#10271f" stop-opacity=".08"/>
+
+    <linearGradient id="akira-trail-amber" x1="720" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.1"/>
     </linearGradient>
-    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+
+    <linearGradient id="top-laser" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E61E2A"/>
+      <stop offset="32%" stop-color="#F59E0B" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#F3EFE6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#E61E2A" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="cyber-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#F3EFE6" stroke-opacity="0.038" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="frame-clip">
+      <rect width="1280" height="360" rx="10"/>
+    </clipPath>
   </defs>
-  <rect width="1280" height="340" fill="url(#sky)"/>
-  <circle cx="1000" cy="68" r="62" fill="#f5f5e9" opacity=".48" filter="url(#blur)"/>
-  <path d="M0 210 170 80 300 176 475 54 675 204 820 106 1030 207 1155 105 1280 183V340H0Z" fill="#82998b" opacity=".7"/>
-  <path d="M0 235 170 137 310 221 485 123 660 234 825 145 1010 238 1160 144 1280 211V340H0Z" fill="#5d7969" opacity=".78"/>
-  <path d="M0 255 Q190 218 350 248 T700 247 T1030 245 T1280 230V340H0Z" fill="url(#water)"/>
-  <path d="M0 273 Q180 250 360 272 T720 270 T1050 264 T1280 255" fill="none" stroke="#d9e4dd" stroke-opacity=".38" stroke-width="3"/>
-  <path d="M0 296 Q190 277 380 295 T760 291 T1120 284 T1280 281" fill="none" stroke="#d9e4dd" stroke-opacity=".22" stroke-width="2"/>
-  <rect width="1280" height="340" fill="url(#shade)"/>
-  <g fill="#f6f7f2">
-    <text x="76" y="88" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="5" opacity=".8">SOFTWARE ENGINEERING · BRAZIL</text>
-    <text x="70" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="bold" letter-spacing="-4">ryan<tspan fill="#c4d8cb">falcão.</tspan></text>
-    <text x="78" y="238" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="2.3">BACKEND DEVELOPER  /  JAVA &amp; SPRING BOOT</text>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Base Obsidian Canvas -->
+    <rect width="1280" height="360" fill="url(#bg-grad)"/>
+    <rect width="1280" height="360" fill="url(#cyber-grid)"/>
+    <rect width="1280" height="360" fill="url(#crimson-glow)"/>
+    <rect width="1280" height="360" fill="url(#amber-glow)"/>
+
+    <!-- Subtle Akira Perspective Horizon & Speed Trails -->
+    <g opacity="0.55">
+      <path d="M 650 318 L 1280 244" stroke="url(#akira-trail-red)" stroke-width="2.2"/>
+      <path d="M 700 328 L 1280 264" stroke="url(#akira-trail-amber)" stroke-width="1.4"/>
+      <path d="M 760 338 L 1280 286" stroke="url(#akira-trail-red)" stroke-width="1" stroke-opacity="0.5"/>
+    </g>
+
+    <!-- Subtle Evangelion Hex Geometry Watermark (right background) -->
+    <g stroke="#F3EFE6" stroke-opacity="0.05" stroke-width="1" fill="none">
+      <polygon points="1175,38 1218,63 1218,113 1175,138 1132,113 1132,63"/>
+      <polygon points="1218,113 1261,138 1261,188 1218,213 1175,188 1175,138"/>
+      <polygon points="1132,113 1175,138 1175,188 1132,213 1089,188 1089,138"/>
+    </g>
+
+    <!-- Top Laser Bar -->
+    <rect x="0" y="0" width="1280" height="3" fill="url(#top-laser)"/>
+
+    <!-- Left Vertical Architectural Rail -->
+    <line x1="36" y1="24" x2="36" y2="336" stroke="#F3EFE6" stroke-opacity="0.1" stroke-width="1"/>
+    <rect x="34" y="42" width="4" height="36" fill="#E61E2A"/>
+    <text x="24" y="290" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="2.5" transform="rotate(-90 24 290)">RF-01 // NEO-BACKEND</text>
+
+    <!-- Corner Registration Ticks -->
+    <path d="M 14 28 V 14 H 28" stroke="#E61E2A" stroke-width="1.4" stroke-opacity="0.8"/>
+    <path d="M 1266 28 V 14 H 1252" stroke="#F3EFE6" stroke-width="1.2" stroke-opacity="0.28"/>
+    <path d="M 14 332 V 346 H 28" stroke="#F3EFE6" stroke-width="1.2" stroke-opacity="0.28"/>
+    <path d="M 1266 332 V 346 H 1252" stroke="#E61E2A" stroke-width="1.4" stroke-opacity="0.8"/>
+
+    <!-- LEFT COLUMN: EDITORIAL HERO -->
+    <!-- Eyebrow Strip -->
+    <rect x="66" y="46" width="96" height="22" rx="2" fill="#E61E2A" fill-opacity="0.16" stroke="#E61E2A" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="114" y="61" text-anchor="middle" fill="#F3EFE6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">EPISODE 00</text>
+    <text x="176" y="61" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.8">新世紀バックエンド</text>
+    <text x="328" y="61" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">// JOÃO PESSOA, PB</text>
+
+    <!-- Main Name Display -->
+    <text x="64" y="148" fill="#F3EFE6" font-family="Georgia, 'Times New Roman', serif" font-size="74" font-weight="700" letter-spacing="-1.5">RYAN FALCÃO<tspan fill="#E61E2A">.</tspan></text>
+
+    <!-- Akira Pill Mark + Role Headline -->
+    <g transform="translate(66, 174)">
+      <rect x="0.5" y="1.5" width="26" height="12" rx="6" stroke="#F3EFE6" stroke-opacity="0.45" stroke-width="1"/>
+      <path d="M 6 2 H 13.5 V 13 H 6 C 3.1 13 1 10.5 1 7.5 C 1 4.5 3.1 2 6 2 Z" fill="#E61E2A"/>
+      <path d="M 13.5 2 H 21 C 23.9 2 26 4.5 26 7.5 C 26 10.5 23.9 13 21 13 H 13.5 V 2 Z" fill="#F3EFE6"/>
+      <text x="38" y="12" fill="#F3EFE6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="2.2">BACKEND ENGINEER  <tspan fill="#E61E2A">//</tspan>  <tspan fill="#F59E0B">JAVA &amp; SPRING BOOT</tspan></text>
+    </g>
+
+    <!-- Editorial Tagline -->
+    <text x="66" y="226" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="400">Behind every great user experience is a well-architected backend.</text>
+    <text x="66" y="250" fill="#8B8880" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="400">Software Engineering @ UNIPÊ · REST APIs · Security · Relational Data · Docker</text>
+
+    <!-- Bottom Kinetic Credits Bar -->
+    <line x1="66" y1="292" x2="736" y2="292" stroke="#F3EFE6" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="66" y="318" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4">
+      <tspan fill="#E61E2A">01</tspan> ARCHITECTURE  <tspan fill="#3A3A44">//</tspan>  <tspan fill="#F59E0B">02</tspan> SECURITY  <tspan fill="#3A3A44">//</tspan>  <tspan fill="#39FF88">03</tspan> DATA &amp; INFRA  <tspan fill="#3A3A44">//</tspan>  <tspan fill="#B1ADA4">3, 2, 1 — LET'S CODE</tspan>
+    </text>
+
+    <!-- RIGHT COLUMN: NERV / SYSTEM TELEMETRY CARD -->
+    <g transform="translate(792, 44)">
+      <rect width="430" height="272" rx="6" fill="#0E0E13" fill-opacity="0.92" stroke="#F3EFE6" stroke-opacity="0.14" stroke-width="1"/>
+      <rect width="430" height="2" rx="1" fill="#E61E2A"/>
+
+      <!-- Card Header -->
+      <text x="20" y="28" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8">UNIT-01 // CANDIDATE DOSSIER</text>
+      <circle cx="402" cy="24" r="4.5" fill="#39FF88" class="pulse-dot"/>
+      <line x1="20" y1="40" x2="410" y2="40" stroke="#F3EFE6" stroke-opacity="0.1" stroke-width="1"/>
+
+      <!-- Availability Pill -->
+      <rect x="20" y="54" width="390" height="32" rx="4" fill="#39FF88" fill-opacity="0.08" stroke="#39FF88" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="35" cy="70" r="3.5" fill="#39FF88" class="pulse-dot"/>
+      <text x="47" y="74" fill="#39FF88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="700" letter-spacing="0.7">OPEN TO BACKEND INTERNSHIP · REMOTE / HYBRID</text>
+
+      <!-- Key-Value Specs -->
+      <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
+        <text x="20" y="114" fill="#706E68">PRIMARY</text>
+        <text x="112" y="114" fill="#F3EFE6" font-weight="600">Java · Spring Boot · REST</text>
+
+        <text x="20" y="138" fill="#706E68">SECONDARY</text>
+        <text x="112" y="138" fill="#B1ADA4">Python · Django · React / TS</text>
+
+        <text x="20" y="162" fill="#706E68">SECURITY</text>
+        <text x="112" y="162" fill="#B1ADA4">Spring Security · JWT · OAuth 2.0</text>
+
+        <text x="20" y="186" fill="#706E68">DATA/INFRA</text>
+        <text x="112" y="186" fill="#B1ADA4">PostgreSQL · MySQL · Docker · Azure</text>
+      </g>
+
+      <line x1="20" y1="206" x2="410" y2="206" stroke="#F3EFE6" stroke-opacity="0.1" stroke-width="1"/>
+
+      <!-- Eva Sync Wave Footer inside Card -->
+      <text x="20" y="230" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4">SYNC RATE</text>
+      <text x="20" y="250" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1">100.0%</text>
+
+      <g transform="translate(112, 222)">
+        <line x1="0" y1="16" x2="298" y2="16" stroke="#F3EFE6" stroke-opacity="0.1" stroke-width="1"/>
+        <path class="sync-line" d="M 0 16 Q 15 2, 30 16 T 60 16 T 90 16 T 120 16 T 150 16 T 180 16 T 210 16 T 240 16 T 270 16 T 298 16" stroke="#39FF88" stroke-width="1.5" fill="none"/>
+        <path d="M 0 16 Q 15 28, 30 16 T 60 16 T 90 16 T 120 16 T 150 16 T 180 16 T 210 16 T 240 16 T 270 16 T 298 16" stroke="#FF6B00" stroke-width="1.1" stroke-opacity="0.65" fill="none"/>
+      </g>
+    </g>
+
+    <!-- Outer Hairline Border -->
+    <rect x="0.5" y="0.5" width="1279" height="359" rx="10" stroke="#F3EFE6" stroke-opacity="0.12"/>
   </g>
-  <path d="M78 270H260" stroke="#d5e4d9" stroke-width="2" opacity=".8"/>
-  <text x="78" y="305" fill="#eef3ed" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3" opacity=".85">CODE WITH PURPOSE.</text>
 </svg>

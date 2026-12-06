@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="236" viewBox="0 0 1280 236" fill="none" role="img" aria-labelledby="pipe-title pipe-desc">
+  <title id="pipe-title">Backend Request Lifecycle — How Ryan Falcão Designs Systems</title>
+  <desc id="pipe-desc">Four-stage backend architecture pipeline: Client Contract, Security Gate, Domain Engine, and Data &amp; Infrastructure.</desc>
+
+  <defs>
+    <pattern id="pipe-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#F3EFE6" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <clipPath id="pipe-clip">
+      <rect width="1280" height="236" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pipe-clip)">
+    <rect width="1280" height="236" fill="#070709"/>
+    <rect width="1280" height="236" fill="url(#pipe-grid)"/>
+
+    <!-- Header Strip -->
+    <text x="34" y="31" fill="#E61E2A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">REQUEST LIFECYCLE // END-TO-END BACKEND FLOW</text>
+    <text x="1246" y="31" text-anchor="end" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.6">DESIGNED FOR CLARITY · SECURITY · PERSISTENCE</text>
+    <line x1="34" y1="44" x2="1246" y2="44" stroke="#F3EFE6" stroke-opacity="0.1" stroke-width="1"/>
+
+    <!-- Connectors between stages -->
+    <g stroke="#F3EFE6" stroke-opacity="0.32" stroke-width="1.5">
+      <line x1="310" y1="130" x2="338" y2="130"/>
+      <polygon points="338,126 346,130 338,134" fill="#E61E2A" stroke="none"/>
+
+      <line x1="622" y1="130" x2="650" y2="130"/>
+      <polygon points="650,126 658,130 650,134" fill="#F59E0B" stroke="none"/>
+
+      <line x1="934" y1="130" x2="962" y2="130"/>
+      <polygon points="962,126 970,130 962,134" fill="#39FF88" stroke="none"/>
+    </g>
+
+    <!-- STAGE 01: CLIENT CONTRACT -->
+    <g transform="translate(34, 62)">
+      <rect width="276" height="148" rx="6" fill="#0E0E13" stroke="#F3EFE6" stroke-opacity="0.14" stroke-width="1"/>
+      <rect width="276" height="2.5" rx="1" fill="#E61E2A"/>
+      <text x="16" y="26" fill="#E61E2A" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">STAGE 01</text>
+      <text x="260" y="26" text-anchor="end" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">HTTP / JSON</text>
+      <text x="16" y="54" fill="#F3EFE6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Client &amp; API Contract</text>
+      <text x="16" y="76" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Validated payloads, typed DTOs,</text>
+      <text x="16" y="93" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">and predictable REST semantics.</text>
+      <rect x="16" y="112" width="244" height="24" rx="3" fill="#070709" stroke="#F3EFE6" stroke-opacity="0.08"/>
+      <text x="25" y="128" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">REST · OpenAPI · React / TS</text>
+    </g>
+
+    <!-- STAGE 02: SECURITY GATE -->
+    <g transform="translate(346, 62)">
+      <rect width="276" height="148" rx="6" fill="#0E0E13" stroke="#F3EFE6" stroke-opacity="0.14" stroke-width="1"/>
+      <rect width="276" height="2.5" rx="1" fill="#FF6B00"/>
+      <text x="16" y="26" fill="#FF6B00" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">STAGE 02</text>
+      <text x="260" y="26" text-anchor="end" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">AUTH &amp; GUARD</text>
+      <text x="16" y="54" fill="#F3EFE6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Security Gate</text>
+      <text x="16" y="76" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Stateless JWT verification, role</text>
+      <text x="16" y="93" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">policies, OAuth, and rate limits.</text>
+      <rect x="16" y="112" width="244" height="24" rx="3" fill="#070709" stroke="#F3EFE6" stroke-opacity="0.08"/>
+      <text x="25" y="128" fill="#FF6B00" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Spring Security · JWT · OAuth</text>
+    </g>
+
+    <!-- STAGE 03: DOMAIN ENGINE -->
+    <g transform="translate(658, 62)">
+      <rect width="276" height="148" rx="6" fill="#0E0E13" stroke="#F3EFE6" stroke-opacity="0.14" stroke-width="1"/>
+      <rect width="276" height="2.5" rx="1" fill="#F59E0B"/>
+      <text x="16" y="26" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">STAGE 03</text>
+      <text x="260" y="26" text-anchor="end" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">CORE LOGIC</text>
+      <text x="16" y="54" fill="#F3EFE6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Domain Engine</text>
+      <text x="16" y="76" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Layered OOP services, business</text>
+      <text x="16" y="93" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">invariants, and clean error paths.</text>
+      <rect x="16" y="112" width="244" height="24" rx="3" fill="#070709" stroke="#F3EFE6" stroke-opacity="0.08"/>
+      <text x="25" y="128" fill="#F3EFE6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Java · Spring Boot · Django</text>
+    </g>
+
+    <!-- STAGE 04: DATA & INFRA -->
+    <g transform="translate(970, 62)">
+      <rect width="276" height="148" rx="6" fill="#0E0E13" stroke="#F3EFE6" stroke-opacity="0.14" stroke-width="1"/>
+      <rect width="276" height="2.5" rx="1" fill="#39FF88"/>
+      <text x="16" y="26" fill="#39FF88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">STAGE 04</text>
+      <text x="260" y="26" text-anchor="end" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">PERSISTENCE</text>
+      <text x="16" y="54" fill="#F3EFE6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Data &amp; Infrastructure</text>
+      <text x="16" y="76" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">Normalized ER schemas, indexed</text>
+      <text x="16" y="93" fill="#B1ADA4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">SQL queries &amp; Docker containers.</text>
+      <rect x="16" y="112" width="244" height="24" rx="3" fill="#070709" stroke="#F3EFE6" stroke-opacity="0.08"/>
+      <text x="25" y="128" fill="#39FF88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">PostgreSQL · MySQL · Docker</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1279" height="235" rx="10" stroke="#F3EFE6" stroke-opacity="0.12"/>
+  </g>
+</svg>

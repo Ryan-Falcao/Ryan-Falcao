@@ -1,141 +1,166 @@
- <div align="center">
+<div align="center">
 
-  <sub>SOFTWARE ENGINEERING · JOÃO PESSOA, BRAZIL</sub>
+  <a href="https://ryan-falcao.vercel.app" target="_blank">
+    <img src="./assets/readme-cover.svg" alt="Ryan Falcão — Backend Engineer | Java, Spring Boot, Python & PostgreSQL" width="100%" />
+  </a>
 
-  # Ryan Falcão
-
-  **Backend development · Java, Spring Boot, Python & Django**
+  <br /><br />
 
   <p>
-    <a href="https://ryan-falcao.vercel.app">Portfolio</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/ryan-falcao">LinkedIn</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Ryan-Falcao">GitHub</a>
+    <a href="https://ryan-falcao.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-ryan--falcao.vercel.app-E61E2A?style=for-the-badge&logo=vercel&logoColor=F3EFE6&labelColor=0E0E13" alt="Portfolio" /></a>
+    &nbsp;
+    <a href="https://www.linkedin.com/in/ryan-falcao"><img src="https://img.shields.io/badge/LINKEDIN-ryan--falcao-181820?style=for-the-badge&labelColor=0E0E13" alt="LinkedIn" /></a>
+    &nbsp;
+    <a href="mailto:ryanmarques2007f@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let%27s%20Talk-181820?style=for-the-badge&logo=gmail&logoColor=E61E2A&labelColor=0E0E13" alt="Email" /></a>
+    &nbsp;
+    <a href="https://wa.me/5583988519664?text=Ol%C3%A1%2C%20Ryan!%20Conheci%20seu%20GitHub%20e%20gostaria%20de%20conversar."><img src="https://img.shields.io/badge/WHATSAPP-Direct-181820?style=for-the-badge&logo=whatsapp&logoColor=39FF88&labelColor=0E0E13" alt="WhatsApp" /></a>
   </p>
 
-  <sub>Software Engineering student at UNIPÊ · Open to internship and junior opportunities</sub>
+  <sub><b>Software Engineering @ UNIPÊ</b> &nbsp;·&nbsp; João Pessoa, Brazil (UTC−3) &nbsp;·&nbsp; <b>Open to Backend / Software Engineering Internships</b></sub>
 
 </div>
 
 ---
 
-### A little about me
+### `01` // PROFILE &nbsp;<sub>第壱話</sub>
 
-I'm a Software Engineering student at UNIPÊ, currently focused on backend development.
+I'm **Ryan Falcão**, a Software Engineering undergraduate at **UNIPÊ** focused on **backend development** with **Java & Spring Boot**, alongside **Python & Django** and relational databases.
 
-Most of my recent work involves building REST APIs and full-stack applications with Java, Spring Boot, Python and Django, backed by relational databases.
+> *"Behind every great user experience is a well-engineered backend."*
 
-I like understanding what happens behind a feature — from the API contract and authentication flow to the database structure and deployment. I also work with frontend technologies when a project calls for it.
+I enjoy owning the mechanics behind a feature — from **ER data modeling and clean REST contracts** to **authentication flows (Spring Security, JWT, OAuth 2.0), business rules, Dockerized environments, and production deployment**. When a product needs an interface, I connect it cleanly with **React & TypeScript**.
 
-### Technologies
+I'm currently looking for a **Backend or Software Engineering Internship** (remote or hybrid) where I can contribute to production codebases, learn from experienced teams through code review, and keep raising the bar on architecture, security, and testing.
 
-**Backend**
+---
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="19" alt="Java" /> Java &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="19" alt="Spring Boot" /> Spring Boot &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="19" alt="Python" /> Python &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="19" alt="Django" /> Django &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="19" alt="Node.js" /> Node.js &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="19" alt="PHP" /> PHP
-</p>
+### `02` // ENGINEERING ARCHITECTURE &nbsp;<sub>第弐話</sub>
 
-**Frontend**
+<div align="center">
+  <img src="./assets/readme-pipeline.svg" alt="Backend Request Lifecycle: Client Contract -> Security Gate -> Domain Engine -> Data & Infrastructure" width="100%" />
+</div>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="19" alt="React" /> React &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="19" alt="JavaScript" /> JavaScript &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="19" alt="TypeScript" /> TypeScript &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="19" alt="HTML5" /> HTML5 &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="19" alt="CSS3" /> CSS3
-</p>
+<br />
 
-**Databases**
+| `01` · Domain & Clean REST | `02` · Security by Foundation | `03` · Data & Real Persistence |
+| :--- | :--- | :--- |
+| Clear separation between business logic, predictable HTTP/DTO contracts, and maintainable OOP code built to evolve with a team. | Authentication isn't an afterthought: designing routes with **Spring Security**, stateless **JWT**, **OAuth 2.0**, input validation, and rate limiting. | Relational ER modeling before writing the first controller — connecting **PostgreSQL**, **MySQL**, **Azure Data Lake**, and **Docker**. |
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="19" alt="PostgreSQL" /> PostgreSQL &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="19" alt="MySQL" /> MySQL
-</p>
+---
 
-**Tools & platforms**
+### `03` // PRODUCTION ARCHIVES &nbsp;<sub>第参話</sub>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="19" alt="Docker" /> Docker &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="19" alt="Git" /> Git &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="19" alt="GitHub" /> GitHub &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" width="19" alt="Vercel" /> Vercel
+Real applications shipped to production and structured backend repositories demonstrating API design, security, and data modeling:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>CASE 01</code> &nbsp;·&nbsp; BACKEND &amp; SECURITY</sub><br />
+      <a href="https://curtalink.vercel.app/"><b>CurtaLink ↗</b></a><br /><br />
+      Persistent URL shortener engineered for real-world reliability — featuring click analytics, a protected admin panel, server-side validation, and rate limiting.<br /><br />
+      <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>CASE 02</code> &nbsp;·&nbsp; DATA MODELING &amp; SQL</sub><br />
+      <a href="https://polaris-model.vercel.app/"><b>Polaris Model ↗</b></a><br /><br />
+      Online entity–relationship modeling tool that turns domain descriptions into editable ER diagrams and SQL DDL, powered by AI-assisted modeling.<br /><br />
+      <code>Python</code> <code>Django</code> <code>React</code> <code>PostgreSQL</code> <code>AI</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>CASE 03</code> &nbsp;·&nbsp; REST API &amp; AUTH</sub><br />
+      <a href="https://github.com/Ryan-Falcao/wsBackendFabricaDeSoftware26.2"><b>Game Library API ↗</b></a><br /><br />
+      RESTful service for managing personal game libraries with stateless JWT authentication, external API integration, OpenAPI docs, and containerized MySQL.<br /><br />
+      <code>Python</code> <code>DRF</code> <code>JWT</code> <code>MySQL</code> <code>Docker</code> <code>OpenAPI</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>CASE 04</code> &nbsp;·&nbsp; DECOUPLED FULL-STACK</sub><br />
+      <a href="https://descubra-seu-stand-frontend.vercel.app/"><b>Descubra seu Stand ↗</b></a><br /><br />
+      Interactive web application pairing a React frontend with a separately deployed Java &amp; Spring Boot REST API over clean HTTP/JSON contracts.<br /><br />
+      <code>Java</code> <code>Spring Boot</code> <code>React</code> <code>REST API</code>
+    </td>
+  </tr>
+</table>
+
+<p align="right">
+  <sub><a href="https://ryan-falcao.vercel.app">Inspect the interactive 3D portfolio &amp; live request pipeline → <b>ryan-falcao.vercel.app</b></a></sub>
 </p>
 
 ---
 
-### Selected projects
+### `04` // SYSTEM CORE &nbsp;<sub>第四話</sub>
 
-**[01 — Polaris Model ↗](https://polaris-model.vercel.app/)**
-
-An entity–relationship modeling tool that turns domain descriptions into editable diagrams, with AI-assisted modeling features.
-
-`Python` `Django` `React` `PostgreSQL` `AI integrations`
-
-**[02 — CurtaLink ↗](https://curtalink.vercel.app/)**
-
-A URL shortener with click tracking, a protected admin area, server-side validation and rate limiting.
-
-`Java` `Spring Boot` `Docker` `PostgreSQL`
-
-**[03 — Descubra seu Stand ↗](https://descubra-seu-stand-frontend.vercel.app/)**
-
-A full-stack application connecting a React interface to a separately deployed Spring Boot REST API.
-
-`Java` `Spring Boot` `React`
-
-**[04 — Game Library API ↗](https://github.com/Ryan-Falcao/wsBackendFabricaDeSoftware26.2)**
-
-A REST API for managing a personal game library, featuring JWT authentication, external API integration and OpenAPI documentation.
-
-`Python` `Django REST Framework` `JWT` `Docker` `MySQL`
-
-<p align="center">
-  <a href="https://ryan-falcao.vercel.app">Explore more projects →</a>
-</p>
+| Layer | Technologies |
+| :--- | :--- |
+| **Core Backend** | ![Java](https://img.shields.io/badge/Java-0E0E13?style=flat-square&logo=openjdk&logoColor=E61E2A) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0E0E13?style=flat-square&logo=springboot&logoColor=39FF88) ![Python](https://img.shields.io/badge/Python-0E0E13?style=flat-square&logo=python&logoColor=F59E0B) ![Django](https://img.shields.io/badge/Django_%26_DRF-0E0E13?style=flat-square&logo=django&logoColor=F3EFE6) ![REST APIs](https://img.shields.io/badge/REST_APIs-0E0E13?style=flat-square&logo=openapiinitiative&logoColor=FF6B00) |
+| **Security** | ![Spring Security](https://img.shields.io/badge/Spring_Security-0E0E13?style=flat-square&logo=springsecurity&logoColor=39FF88) ![JWT](https://img.shields.io/badge/JWT-0E0E13?style=flat-square&logo=jsonwebtokens&logoColor=E61E2A) ![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-0E0E13?style=flat-square&logo=auth0&logoColor=F59E0B) |
+| **Data & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0E0E13?style=flat-square&logo=postgresql&logoColor=88C0D0) ![MySQL](https://img.shields.io/badge/MySQL-0E0E13?style=flat-square&logo=mysql&logoColor=F59E0B) ![SQL](https://img.shields.io/badge/ER_Modeling_%26_SQL-0E0E13?style=flat-square) ![Azure Data Lake](https://img.shields.io/badge/Azure_Data_Lake-0E0E13?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-0E0E13?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-0E0E13?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0E0E13?style=flat-square&logo=javascript&logoColor=F59E0B) |
+| **Infra & Core** | ![Docker](https://img.shields.io/badge/Docker-0E0E13?style=flat-square&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-0E0E13?style=flat-square&logo=git&logoColor=E61E2A) ![GitHub](https://img.shields.io/badge/GitHub-0E0E13?style=flat-square&logo=github&logoColor=F3EFE6) ![C](https://img.shields.io/badge/C_Fundamentals-0E0E13?style=flat-square&logo=c&logoColor=B1ADA4) |
 
 ---
 
-### Currently exploring
+### `05` // CHRONOLOGY & CURRENT FOCUS &nbsp;<sub>第五話</sub>
 
-- Automated testing with JUnit, Mockito and pytest.
-- API security, authentication flows and application design.
-- CI/CD workflows and deployment practices.
-
-### A side quest
-
-Outside software development, I spend some time with anime, games and other geeky stuff. Here's a small corner for that.
-
-<!--START_SECTION:anime-->
-<p align="center">
-  <sub>Anime picks will show up here.</sub>
-</p>
-<!--END_SECTION:anime-->
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <b>Education &amp; Credentials</b><br /><br />
+      <ul>
+        <li><b>B.Sc. in Software Engineering</b> — UNIPÊ <sub>(In progress)</sub></li>
+        <li><b>Data Engineering on Azure</b> — Microsoft <sub>(2026)</sub></li>
+        <li><b>Generative AI &amp; Agents</b> — Microsoft <sub>(2026)</sub></li>
+        <li><b>Introduction to Git</b> — Microsoft <sub>(2026)</sub></li>
+        <li><b>Prompt Engineering &amp; AI Applications</b> — UNIPÊ <sub>(2026)</sub></li>
+        <li><b>Object-Oriented Programming (OOP)</b> — Fundação Bradesco <sub>(2026)</sub></li>
+      </ul>
+    </td>
+    <td width="46%" valign="top">
+      <b>Currently Sharpening</b><br /><br />
+      <ul>
+        <li><b>Automated Testing</b> — unit &amp; integration suites with <code>JUnit 5</code>, <code>Mockito</code>, and <code>pytest</code>.</li>
+        <li><b>API Security &amp; Resilience</b> — token lifecycles, role-based access control, and structured error handling.</li>
+        <li><b>Delivery &amp; DevOps</b> — <code>CI/CD</code> pipelines, multi-stage Docker builds, and clean deployment workflows.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### GitHub activity
+### `06` // TELEMETRY &nbsp;<sub>第六話</sub>
 
 <div align="center">
 
   <a href="https://github.com/Ryan-Falcao">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ryan-Falcao&show_icons=true&hide_border=true&bg_color=00000000&title_color=8b5cf6&text_color=9ca3af&icon_color=8b5cf6&rank_icon=github" alt="GitHub statistics" />
+    <img height="162" src="https://github-readme-stats.vercel.app/api?username=Ryan-Falcao&show_icons=true&bg_color=070709&border_color=23232A&border_radius=8&title_color=E61E2A&text_color=B1ADA4&icon_color=F59E0B&ring_color=E61E2A&rank_icon=github" alt="Ryan Falcão GitHub Statistics" />
   </a>
   <a href="https://github.com/Ryan-Falcao">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan-Falcao&layout=compact&hide_border=true&bg_color=00000000&title_color=8b5cf6&text_color=9ca3af" alt="Most used languages" />
+    <img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan-Falcao&layout=compact&bg_color=070709&border_color=23232A&border_radius=8&title_color=E61E2A&text_color=B1ADA4" alt="Most Used Languages" />
   </a>
 
-  <br />
+  <br /><br />
 
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ryan-Falcao&bg_color=00000000&color=9ca3af&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity" />
+  <a href="https://github.com/Ryan-Falcao">
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ryan-Falcao&bg_color=070709&color=B1ADA4&line=E61E2A&point=F59E0B&area=true&area_color=E61E2A&border_color=23232A&radius=8&custom_title=CONTRIBUTION%20TELEMETRY" alt="GitHub Contribution Activity Graph" />
+  </a>
 
 </div>
 
+---
+
+### `07` // OPEN CHANNEL &nbsp;<sub>最終話</sub>
+
+Looking for a **backend intern** who cares about clean architecture, security, relational data, and shipping real software? I'd love to chat about your team and how I can contribute.
+
+- **Portfolio:** [ryan-falcao.vercel.app](https://ryan-falcao.vercel.app)
+- **LinkedIn:** [linkedin.com/in/ryan-falcao](https://www.linkedin.com/in/ryan-falcao)
+- **Email:** [ryanmarques2007f@gmail.com](mailto:ryanmarques2007f@gmail.com)
+- **Location:** João Pessoa, PB — Brazil *(available for remote & hybrid opportunities)*
+
+<br />
+
 <div align="center">
-  <sub>Thanks for stopping by. Feel free to explore my work.</sub>
+  <img src="./assets/readme-footer.svg" alt="See You Space Coder — Ryan Falcão" width="100%" />
 </div>
