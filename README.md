@@ -1,74 +1,141 @@
-<div align="center">
+ <div align="center">
 
-<img src="./public/images/github-readme-banner.svg" alt="Ryan Falcão — Software Engineering Student, Backend-focused developer" width="100%" />
+  <sub>SOFTWARE ENGINEERING · JOÃO PESSOA, BRAZIL</sub>
 
-<br />
+  # Ryan Falcão
 
-**Software Engineering Student · Backend & Full Stack Developer**
+  **Backend development · Java, Spring Boot, Python & Django**
 
-[Portfolio](https://ryan-falcao-portfolio.vercel.app) &nbsp;·&nbsp; [GitHub](https://github.com/Ryan-Falcao) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ryan-falcao)
+  <p>
+    <a href="https://ryan-falcao.vercel.app">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/ryan-falcao">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Ryan-Falcao">GitHub</a>
+  </p>
 
-</div>
-
-<br />
-
-## About
-
-I’m a Software Engineering student at **UNIPÊ**, based in João Pessoa, Brazil, with an expected graduation in 2029. My main focus is building backend applications with **Java and Spring Boot**—from REST APIs and authentication to data persistence. I also build full-stack projects with React and work with Python and Django. I’m especially interested in software architecture, secure applications, and thoughtful uses of AI.
-
-## Toolkit
-
-**Backend**  
-<img src="./public/images/skills/java.svg" width="22" height="22" alt="Java" /> Java &nbsp; <img src="./public/images/skills/springboot.svg" width="22" height="22" alt="Spring Boot" /> Spring Boot &nbsp; <img src="./public/images/skills/springsecurity.svg" width="22" height="22" alt="Spring Security" /> Spring Security &nbsp; <img src="./public/images/skills/python.svg" width="22" height="22" alt="Python" /> Python &nbsp; <img src="./public/images/skills/django.svg" width="22" height="22" alt="Django" /> Django
-
-**Frontend**  
-<img src="./public/images/skills/react.svg" width="22" height="22" alt="React" /> React &nbsp; <img src="./public/images/skills/typescript.svg" width="22" height="22" alt="TypeScript" /> TypeScript &nbsp; <img src="./public/images/skills/javascript.svg" width="22" height="22" alt="JavaScript" /> JavaScript
-
-**Data**  
-<img src="./public/images/skills/postgresql.svg" width="22" height="22" alt="PostgreSQL" /> PostgreSQL &nbsp; <img src="./public/images/skills/mysql.svg" width="22" height="22" alt="MySQL" /> MySQL &nbsp; SQL
-
-**Tools & concepts**  
-<img src="./public/images/skills/docker.svg" width="22" height="22" alt="Docker" /> Docker &nbsp; <img src="./public/images/skills/git.svg" width="22" height="22" alt="Git" /> Git & GitHub &nbsp; JWT · OAuth · REST APIs · C
-
-## Selected work
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://polaris-model.vercel.app/"><img src="./public/images/projects/polaris-model.jpg" alt="Polaris Model application screenshot" width="100%" /></a>
-      <h3><a href="https://polaris-model.vercel.app/">Polaris Model ↗</a></h3>
-      <p>An entity-relationship modeling tool exploring AI-assisted workflows for data design.</p>
-      <sub>Django · Django REST Framework · React · AI integrations</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://descubra-seu-stand-frontend.vercel.app/"><img src="./public/images/projects/descubra-seu-stand.jpg" alt="Descubra seu Stand application screenshot" width="100%" /></a>
-      <h3><a href="https://descubra-seu-stand-frontend.vercel.app/">Descubra seu Stand ↗</a></h3>
-      <p>A full-stack experience: a React interface calls a Java API to return a personalized result from a birth date.</p>
-      <sub>Java · Spring Boot · REST API · React</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://curtalink.vercel.app/"><img src="./public/images/projects/curtalink.jpg" alt="CurtaLink application screenshot" width="100%" /></a>
-      <h3><a href="https://curtalink.vercel.app/">CurtaLink ↗</a></h3>
-      <p>A focused URL shortener that turns long addresses into compact links ready to share.</p>
-      <sub>Java · Spring Boot · Spring Data JPA · MySQL · React</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><a href="https://github.com/Ryan-Falcao?tab=repositories">Browse my repositories on GitHub ↗</a></p>
-
-## What I’m building toward
-
-I’m looking for an opportunity to contribute to a software team, deepen my backend engineering practice, and keep growing through real product work. I care about understanding the decisions behind a system—not just getting it to run.
-
-## Let’s connect
-
-<div align="center">
-
-[LinkedIn](https://www.linkedin.com/in/ryan-falcao) &nbsp;·&nbsp; [GitHub](https://github.com/Ryan-Falcao) &nbsp;·&nbsp; [Portfolio](https://ryan-falcao-portfolio.vercel.app)
+  <sub>Software Engineering student at UNIPÊ · Open to internship and junior opportunities</sub>
 
 </div>
 
-<br />
+---
 
-<div align="center"><sub>Nord-inspired · Clear interfaces, dependable systems, continuous learning.</sub></div>
+### A little about me
+
+I'm a Software Engineering student at UNIPÊ, currently focused on backend development.
+
+Most of my recent work involves building REST APIs and full-stack applications with Java, Spring Boot, Python and Django, backed by relational databases.
+
+I like understanding what happens behind a feature — from the API contract and authentication flow to the database structure and deployment. I also work with frontend technologies when a project calls for it.
+
+### Technologies
+
+**Backend**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="19" alt="Java" /> Java &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="19" alt="Spring Boot" /> Spring Boot &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="19" alt="Python" /> Python &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="19" alt="Django" /> Django &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="19" alt="Node.js" /> Node.js &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="19" alt="PHP" /> PHP
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="19" alt="React" /> React &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="19" alt="JavaScript" /> JavaScript &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="19" alt="TypeScript" /> TypeScript &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="19" alt="HTML5" /> HTML5 &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="19" alt="CSS3" /> CSS3
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="19" alt="PostgreSQL" /> PostgreSQL &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="19" alt="MySQL" /> MySQL
+</p>
+
+**Tools & platforms**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="19" alt="Docker" /> Docker &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="19" alt="Git" /> Git &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="19" alt="GitHub" /> GitHub &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" width="19" alt="Vercel" /> Vercel
+</p>
+
+---
+
+### Selected projects
+
+**[01 — Polaris Model ↗](https://polaris-model.vercel.app/)**
+
+An entity–relationship modeling tool that turns domain descriptions into editable diagrams, with AI-assisted modeling features.
+
+`Python` `Django` `React` `PostgreSQL` `AI integrations`
+
+**[02 — CurtaLink ↗](https://curtalink.vercel.app/)**
+
+A URL shortener with click tracking, a protected admin area, server-side validation and rate limiting.
+
+`Java` `Spring Boot` `Docker` `PostgreSQL`
+
+**[03 — Descubra seu Stand ↗](https://descubra-seu-stand-frontend.vercel.app/)**
+
+A full-stack application connecting a React interface to a separately deployed Spring Boot REST API.
+
+`Java` `Spring Boot` `React`
+
+**[04 — Game Library API ↗](https://github.com/Ryan-Falcao/wsBackendFabricaDeSoftware26.2)**
+
+A REST API for managing a personal game library, featuring JWT authentication, external API integration and OpenAPI documentation.
+
+`Python` `Django REST Framework` `JWT` `Docker` `MySQL`
+
+<p align="center">
+  <a href="https://ryan-falcao.vercel.app">Explore more projects →</a>
+</p>
+
+---
+
+### Currently exploring
+
+- Automated testing with JUnit, Mockito and pytest.
+- API security, authentication flows and application design.
+- CI/CD workflows and deployment practices.
+
+### A side quest
+
+Outside software development, I spend some time with anime, games and other geeky stuff. Here's a small corner for that.
+
+<!--START_SECTION:anime-->
+<p align="center">
+  <sub>Anime picks will show up here.</sub>
+</p>
+<!--END_SECTION:anime-->
+
+---
+
+### GitHub activity
+
+<div align="center">
+
+  <a href="https://github.com/Ryan-Falcao">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ryan-Falcao&show_icons=true&hide_border=true&bg_color=00000000&title_color=8b5cf6&text_color=9ca3af&icon_color=8b5cf6&rank_icon=github" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/Ryan-Falcao">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan-Falcao&layout=compact&hide_border=true&bg_color=00000000&title_color=8b5cf6&text_color=9ca3af" alt="Most used languages" />
+  </a>
+
+  <br />
+
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ryan-Falcao&bg_color=00000000&color=9ca3af&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity" />
+
+</div>
+
+<div align="center">
+  <sub>Thanks for stopping by. Feel free to explore my work.</sub>
+</div>
