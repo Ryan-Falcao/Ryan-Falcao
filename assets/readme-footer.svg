@@ -1,10 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="108" viewBox="0 0 1280 108" fill="none" role="img" aria-labelledby="foot-title">
   <title id="foot-title">See You Space Coder — Ryan Falcão</title>
   <defs>
-    <linearGradient id="foot-laser" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+    <style>
+      @keyframes footSweep {
+        0% { transform: translateX(-340px); }
+        100% { transform: translateX(1320px); }
+      }
+      @keyframes dotBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.2; }
+      }
+      .foot-beam { animation: footSweep 4.2s ease-in-out infinite; }
+      .dot-blink { animation: dotBlink 1.8s ease-in-out infinite; }
+    </style>
+    <linearGradient id="foot-laser" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#E61E2A" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#E61E2A"/>
-      <stop offset="75%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#E61E2A"/>
+      <stop offset="85%" stop-color="#F59E0B"/>
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="foot-clip">
@@ -14,14 +26,15 @@
 
   <g clip-path="url(#foot-clip)">
     <rect width="1280" height="108" fill="#070709"/>
-    <rect x="0" y="0" width="1280" height="2" fill="url(#foot-laser)"/>
+    <rect x="0" y="0" width="1280" height="2" fill="#E61E2A" fill-opacity="0.22"/>
+    <rect x="0" y="0" width="340" height="2" fill="url(#foot-laser)" class="foot-beam"/>
 
     <!-- Left Metadata -->
     <text x="32" y="48" fill="#706E68" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2">RYAN FALCÃO // SOFTWARE ENGINEERING</text>
     <text x="32" y="72" fill="#B1ADA4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">JOÃO PESSOA, PB · JAVA · SPRING BOOT · PYTHON · POSTGRESQL</text>
 
     <!-- Right Cowboy Bebop Sign-off -->
-    <text x="1248" y="64" text-anchor="end" fill="#F3EFE6" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" letter-spacing="2.2">SEE YOU SPACE CODER<tspan fill="#E61E2A">...</tspan></text>
+    <text x="1248" y="64" text-anchor="end" fill="#F3EFE6" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" font-weight="700" letter-spacing="2.2">SEE YOU SPACE CODER<tspan fill="#E61E2A" class="dot-blink">...</tspan></text>
 
     <rect x="0.5" y="0.5" width="1279" height="107" rx="10" stroke="#F3EFE6" stroke-opacity="0.12"/>
   </g>

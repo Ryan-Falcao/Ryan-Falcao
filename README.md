@@ -4,7 +4,11 @@
     <img src="./assets/readme-cover.svg" alt="Ryan Falcão — Backend Engineer | Java, Spring Boot, Python & PostgreSQL" width="100%" />
   </a>
 
-  <br /><br />
+  <br />
+
+  <a href="https://ryan-falcao.vercel.app" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=1100&color=E61E2A&center=true&vCenter=true&width=760&height=34&lines=EPISODE+00+%2F%2F+BACKEND+ENGINEER+%C2%B7+JAVA+%26+SPRING+BOOT;SECURITY-FIRST+APIs+%C2%B7+SPRING+SECURITY+%C2%B7+JWT+%C2%B7+OAUTH+2.0;RELATIONAL+DATA+%C2%B7+POSTGRESQL+%C2%B7+MYSQL+%C2%B7+DOCKER;OPEN+TO+BACKEND+INTERNSHIP+%C2%B7+3%2C+2%2C+1+%E2%80%94+LET%27S+CODE" alt="Animated Backend Terminal" />
+  </a>
 
   <p>
     <a href="https://ryan-falcao.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-ryan--falcao.vercel.app-E61E2A?style=for-the-badge&logo=vercel&logoColor=F3EFE6&labelColor=0E0E13" alt="Portfolio" /></a>
@@ -37,7 +41,9 @@ I'm currently looking for a **Backend or Software Engineering Internship** (remo
 ### `02` // ENGINEERING ARCHITECTURE &nbsp;<sub>第弐話</sub>
 
 <div align="center">
-  <img src="./assets/readme-pipeline.svg" alt="Backend Request Lifecycle: Client Contract -> Security Gate -> Domain Engine -> Data & Infrastructure" width="100%" />
+  <img src="./assets/eva-architecture.gif" alt="EVA Unit-01 — Backend Architecture, Security & Domain Built to Scale" width="100%" />
+  <br /><br />
+  <img src="./assets/readme-pipeline.svg" alt="Animated Backend Request Lifecycle: Client Contract -> Security Gate -> Domain Engine -> Data & Infrastructure" width="100%" />
 </div>
 
 <br />
@@ -50,7 +56,11 @@ I'm currently looking for a **Backend or Software Engineering Internship** (remo
 
 ### `03` // PRODUCTION ARCHIVES &nbsp;<sub>第参話</sub>
 
-Real applications shipped to production and structured backend repositories demonstrating API design, security, and data modeling:
+<div align="center">
+  <img src="./assets/akira-archives.gif" alt="Akira Bike — Neo-Tokyo Production Archives, Live Backend & Full-Stack Apps" width="100%" />
+</div>
+
+<br />
 
 <table>
   <tr>
@@ -134,16 +144,22 @@ Real applications shipped to production and structured backend repositories demo
 <div align="center">
 
   <a href="https://github.com/Ryan-Falcao">
-    <img height="162" src="https://github-readme-stats.vercel.app/api?username=Ryan-Falcao&show_icons=true&bg_color=070709&border_color=23232A&border_radius=8&title_color=E61E2A&text_color=B1ADA4&icon_color=F59E0B&ring_color=E61E2A&rank_icon=github" alt="Ryan Falcão GitHub Statistics" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=Ryan-Falcao&show_icons=true&bg_color=070709&border_color=23232A&border_radius=8&title_color=E61E2A&text_color=B1ADA4&icon_color=F59E0B&ring_color=E61E2A&rank_icon=github" alt="Ryan Falcão GitHub Statistics" />
   </a>
   <a href="https://github.com/Ryan-Falcao">
-    <img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryan-Falcao&layout=compact&bg_color=070709&border_color=23232A&border_radius=8&title_color=E61E2A&text_color=B1ADA4" alt="Most Used Languages" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ryan-Falcao&layout=compact&bg_color=070709&border_color=23232A&border_radius=8&title_color=E61E2A&text_color=B1ADA4" alt="Most Used Languages" />
   </a>
 
   <br /><br />
 
   <a href="https://github.com/Ryan-Falcao">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ryan-Falcao&bg_color=070709&color=B1ADA4&line=E61E2A&point=F59E0B&area=true&area_color=E61E2A&border_color=23232A&radius=8&custom_title=CONTRIBUTION%20TELEMETRY" alt="GitHub Contribution Activity Graph" />
+    <img height="165" src="https://streak-stats.demolab.com/?user=Ryan-Falcao&background=070709&border=23232A&border_radius=8&ring=E61E2A&fire=F59E0B&currStreakLabel=E61E2A&sideLabels=F3EFE6&currStreakNum=F3EFE6&sideNums=F3EFE6&dates=B1ADA4&stroke=23232A" alt="GitHub Contribution Streak" />
+  </a>
+
+  <br /><br />
+
+  <a href="https://github.com/Ryan-Falcao">
+    <img width="92%" src="https://ghchart.rshah.org/E61E2A/Ryan-Falcao" alt="GitHub Contribution Heatmap" />
   </a>
 
 </div>
